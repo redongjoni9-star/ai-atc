@@ -1,0 +1,14 @@
+AI ATC uses the work of others. None of the programs and models below are inside this folder: install.bat and the first
+start get them from their makers.
+
+Voices             Phonon 31M English and phonon-voices, Gradium (Apache-2.0), built on Pocket TTS and Mimi by Kyutai
+                   ptts (MIT or Apache-2.0)
+Speech recognition Whisper by OpenAI (MIT), faster-whisper (MIT) and CTranslate2 (MIT)
+Online voices      edge-tts (LGPL-3.0 and MIT), only if you choose them
+Window             pywebview (BSD-3-Clause)
+Buttons            pynput (LGPL-3.0), pygame-ce (LGPL-2.1)
+Sound and numbers  sounddevice (MIT), soundfile (BSD-3-Clause), NumPy (BSD-3-Clause and others)
+Graphics card      NVIDIA CUDA libraries (NVIDIA's own licence), only on a PC with an NVIDIA card
+
+The people on the ramp are made with MakeHuman / MPFB (CC0).
+X-Plane is made by Laminar Research, the A320 and A321 by ToLiss. AI ATC is not connected with them, Google or Anthropic.

@@ -1,0 +1,36 @@
+AI ATC - LICENCE
+Copyright (c) 2026 Redon255. All rights reserved.
+
+In short: use it for free, do not sell it, do not pass it on or change it without asking.
+
+1. What you may do
+   You may install and use AI ATC for free, on as many of your own computers as you like, with a flight simulator.
+   You may show it in videos, streams and pictures, also when you earn money with them.
+   You may change its settings and make copies for your own backup.
+
+2. What you may not do without written permission from the maker
+   - sell it, rent it, or ask money for it or for access to it, alone or as a part of something else;
+   - give it to others or put it on another website. Please share the link to the official download instead;
+   - publish changed versions of it, or use parts of it in another program;
+   - turn its compiled files back into source code, except where the law gives you that right;
+   - remove or change this licence or the names of the people whose work is in it.
+
+3. The work of others
+   AI ATC uses programs, voices and models made by others. They have their own licences, listed in THIRD_PARTY.txt.
+   This licence does not change those, and takes away none of the rights they give you.
+
+4. Services you connect
+   Google Gemini, Claude and other services have their own terms and may cost money. Your account, your key and those
+   costs are yours.
+
+5. For simulators only
+   Never use AI ATC for real flying, for training that counts towards a licence, or for real air traffic control.
+
+6. No guarantee
+   AI ATC is free and comes as it is. The maker does not promise that it works without faults, and, as far as the law
+   allows, is not responsible for any damage or cost that comes from using it.
+
+7. End
+   If you break these rules, your right to use AI ATC ends and you must delete it.
+
+Questions or permission: Redon255 on Discord
